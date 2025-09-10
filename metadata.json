@@ -1,0 +1,5 @@
+{
+  "name": "AI Study Assistant",
+  "description": "An AI-powered application that helps students by scanning notes to extract text, summarize content, and automatically generate flashcards and quizzes for effective learning.",
+  "requestFramePermissions": []
+}
